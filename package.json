@@ -1,0 +1,31 @@
+{
+  "name": "stridebanking-credit-quickstart",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Credit & Affordability Quickstart: Fullstack Loan Application, Auto/Asset Decision, Cash-Flow & Risk Flags",
+  "dependencies": {
+    "@stridebanking/react": "file:../../sdk/react",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.4",
+    "@types/react": "19.1.2",
+    "@types/react-dom": "19.1.1",
+    "@vitejs/plugin-react": "4.4.1",
+    "tailwindcss": "4.1.4",
+    "typescript": "5.8.3",
+    "vite": "6.3.3"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.mjs",
+    "server": "node --env-file-if-exists=.env server/index.mjs",
+    "webhook": "node --env-file-if-exists=.env server/webhookServer.mjs",
+    "client": "vite",
+    "build": "tsc && vite build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
