@@ -1,6 +1,6 @@
 # StrideBanking — Credit & Affordability Quickstart
 
-Full-stack **Loan Application & Credit Underwriting** reference application inspired by `plaid/credit-quickstart` and powered by StrideBanking (`/v1/embedded-finance/*` & `/v1/analytics/*`).
+Full-stack **Loan Application & Credit Underwriting** reference application powered by **StrideBanking** (`/v1/embedded-finance/*` & `/v1/analytics/*`).
 
 ## Architecture
 - **`src/`**: React + TypeScript + Vite + Tailwind CSS v4 + `@stridebanking/react` (port `5174`)
